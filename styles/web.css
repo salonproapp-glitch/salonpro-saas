@@ -1,0 +1,132 @@
+/* Web-specific styles for BeautyBook */
+
+/* Global responsive styles */
+@media (min-width: 768px) {
+  /* Tablet and desktop adjustments */
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+  }
+  
+  /* Business panel adjustments */
+  .business-panel {
+    display: flex;
+    flex-direction: row;
+  }
+  
+  .sidebar {
+    position: relative !important;
+    width: 280px !important;
+    height: auto !important;
+    box-shadow: none !important;
+    border-right: 1px solid #e2e8f0;
+  }
+  
+  .main-content {
+    flex: 1;
+    margin-left: 0;
+  }
+  
+  /* Calendar grid improvements */
+  .calendar-container {
+    margin: 1rem;
+  }
+  
+  .worker-header-cell {
+    min-width: 120px;
+  }
+  
+  .appointment-slot {
+    min-width: 120px;
+  }
+}
+
+@media (min-width: 1024px) {
+  /* Desktop specific */
+  .container {
+    max-width: 1400px;
+  }
+  
+  /* Larger calendar for desktop */
+  .calendar-container {
+    margin: 2rem;
+  }
+  
+  .worker-header-cell {
+    min-width: 150px;
+  }
+  
+  .appointment-slot {
+    min-width: 150px;
+  }
+  
+  /* Better spacing for forms */
+  .form-container {
+    max-width: 500px;
+    margin: 0 auto;
+  }
+}
+
+/* Web-specific overrides */
+@media (hover: hover) {
+  /* Add hover effects only on devices that support it */
+  .button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  }
+  
+  .card:hover {
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  }
+}
+
+/* Scrollbar styling for web */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+/* Print styles */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  
+  .print-only {
+    display: block !important;
+  }
+}
+
+/* Accessibility improvements */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* High contrast mode */
+@media (prefers-contrast: high) {
+  .button {
+    border: 2px solid currentColor;
+  }
+  
+  .card {
+    border: 1px solid #000;
+  }
+}
